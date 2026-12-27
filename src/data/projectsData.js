@@ -1,5 +1,22 @@
 export const projectsData = [
   {
+    "id": "sentinel-proxy",
+    "name": "sentinel-proxy",
+    "category": "Go",
+    "shortDesc": "SentinelProxy checks incoming web requests before they reach your application. It sits between visitors and your backend server, watches for suspicious traffic using security rules, rate limits, and a local machine...",
+    "fullDesc": "SentinelProxy checks incoming web requests before they reach your application. It sits between visitors and your backend server, watches for suspicious traffic using security rules, rate limits, and a local machine...",
+    "tags": [
+      "Go"
+    ],
+    "github": "https://github.com/rajeshchauhdary/sentinel-proxy",
+    "demo": "#",
+    "highlights": [
+      "Developed primarily in Go",
+      "Documented with project README and source repository",
+      "Automatically synchronized from GitHub"
+    ]
+  },
+  {
     "id": "my-harness",
     "name": "my-harness",
     "category": "Python",
